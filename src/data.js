@@ -5,9 +5,10 @@ export const person = {
   tagline: "Full-stack developer who builds things that matter.",
   year: "3rd Year · B.Tech CSE",
   college: "SRMCEM, Lucknow",
-  email: "YOUR_EMAIL_HERE", // TODO: add your email
+  email: "sumaiyaakhann07@gmail.com",
   linkedin: "https://www.linkedin.com/in/sumaiya-khan07",
   github: "https://github.com/sumaiyak12",
+  instagram: "https://www.instagram.com/_._sumaiya_._5/",
   resume: "", // TODO: "/resume.pdf" after adding it to /public
   bio: [
     "A passionate Computer Science student with a keen interest in Artificial Intelligence, Machine Learning, and innovative technology. I enjoy building impactful projects, exploring creative ideas, and participating in hackathons to turn real-world problems into meaningful solutions.",
@@ -63,15 +64,18 @@ export const projects = [
       { label: "GitHub", href: "" }, // TODO
     ],
   },
-  {
+   {
     id: "03",
     title: "NAQSH",
     tag: "Har Dhaage Ki Kahani",
     desc: "AI-verified provenance for India's handmade crafts, starting with Lucknow's Chikankari. An AI reverse-side embroidery check, a tamper-evident seal and a provenance ledger tell the story of every thread.",
     stack: ["AI Verification", "Blockchain", "QR", "React"],
     shot: "naqsh",
-    live: "",
-    links: [{ label: "View on LinkedIn", href: "https://lnkd.in/dha2tgkq" }],
+    live: "https://naqsh-cyan.vercel.app/",
+    links: [
+      { label: "Live site", href: "https://naqsh-cyan.vercel.app/" },
+      { label: "LinkedIn post", href: "https://lnkd.in/dha2tgkq" },
+    ],
   },
   {
     id: "04",
@@ -121,7 +125,7 @@ export const reel = [
     highlight: true,
   },
   {
-    date: "2026",
+    date: "Oct 21, 2026",
     title: "Hackbuddy Mentor",
     org: "Hackfest Lucknow · GDG on Campus",
     text: "Guided fellow builders in turning ideas into working projects.",

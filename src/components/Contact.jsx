@@ -24,6 +24,11 @@ export default function Contact() {
           <a className="btn" href={person.github} target="_blank" rel="noreferrer">
             GitHub ↗
           </a>
+          {person.instagram && (
+            <a className="btn" href={person.instagram} target="_blank" rel="noreferrer">
+              Instagram ↗
+            </a>
+          )}
           {person.resume && (
             <a className="btn" href={person.resume} download>
               Resume ↓
