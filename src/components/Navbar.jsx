@@ -27,8 +27,7 @@ export default function Navbar() {
     <>
       <header className={`nav ${solid ? "nav--solid" : ""}`}>
         <a href="#top" className="nav__logo serif">
-          {person.first[0]}
-          {person.last[0]}
+          {person.name}
         </a>
         <nav className="nav__links">
           {links.map(([id, label]) => (
